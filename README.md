@@ -11,14 +11,14 @@ Le projet contient deux parties :
 
 ## Objectif
 
-L'objectif est de prédire la variable `retard_paiement`.
+L'objectif est de prédire la variable `retard_paiement`
 
 Cette variable vaut :
 
 - `1` si le client présente un risque de retard de paiement 
 - `0` sinon
 
-Le modèle renvoie aussi une probabilité estimée de retard.
+Le modèle renvoie aussi une probabilité estimée de retard
 
 ## Variables utilisées
 
@@ -42,7 +42,8 @@ Le fichier `entrainement.py` permet de :
 3. entraîner un modèle Random Forest 
 4. évaluer les performances du modèle 
 5. sauvegarder le modèle entraîné dans le dossier `modele`
-6. 
+
+
 Le fichier `api.py` permet de :
 
 charger le modèle sauvegardé 
@@ -60,9 +61,7 @@ Dans un contexte de risque, ce choix peut être utile car il vaut mieux repérer
 
 ## Résultats du modèle
 
-La base simulée contient 2 000 clients.
-
-La variable `retard_paiement` est déséquilibrée : environ 9,6 % des clients sont en situation de retard.
+La base simulée contient 2 000 clients. La variable `retard_paiement` est déséquilibrée : environ 9,6 % des clients sont en situation de retard.
 
 Après ajustement du seuil de décision, le modèle obtient notamment :
 
