@@ -24,14 +24,14 @@ Le modèle renvoie aussi une probabilité estimée de retard
 
 La base simulée contient plusieurs variables :
 
-- `age` : âge du client 
-- `revenu_mensuel` : revenu mensuel du client 
-- `anciennete_client` : ancienneté du client en mois 
-- `nombre_factures_impayees` : nombre de factures déjà impayées 
-- `montant_facture` : montant de la facture 
-- `score_satisfaction` : score de satisfaction du client 
-- `frequence_utilisation` : fréquence d'utilisation du service 
-- `type_contrat` : type de contrat du client
+ `age` : âge du client 
+ `revenu_mensuel` : revenu mensuel du client 
+ `anciennete_client` : ancienneté du client en mois 
+ `nombre_factures_impayees` : nombre de factures déjà impayées 
+ `montant_facture` : montant de la facture 
+ `score_satisfaction` : score de satisfaction du client 
+ `frequence_utilisation` : fréquence d'utilisation du service 
+ `type_contrat` : type de contrat du client
 
 ## Fonctionnement du projet
 
@@ -65,10 +65,10 @@ La base simulée contient 2 000 clients. La variable `retard_paiement` est dés�
 
 Après ajustement du seuil de décision, le modèle obtient notamment :
 
-- Accuracy : environ 0,73 ;
-- Precision : environ 0,17 ;
-- Recall : environ 0,48 ;
-- F1-score : environ 0,25 ;
-- ROC-AUC : environ 0,69.
+- Accuracy : environ 0,73 
+- Precision : environ 0,17 
+- Recall : environ 0,48 
+- F1-score : environ 0,25 
+- ROC-AUC : environ 0,69
 
 Le recall est important dans ce projet, car l'objectif est surtout de repérer les clients qui risquent réellement d'avoir un retard de paiement.
