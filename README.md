@@ -10,7 +10,6 @@ Le projet contient deux parties :
 - une API FastAPI permettant d'utiliser le modèle sur de nouvelles données.
 
 ## Objectif
-
 L'objectif est de prédire la variable `retard_paiement`
 
 Cette variable vaut :
